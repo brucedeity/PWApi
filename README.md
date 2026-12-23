@@ -47,6 +47,8 @@ $api->client->callMany('GetRoleBase', [['id' => 1024], ['id' => 1040]]);
 $api->client->request('GMOnlineNum', ['gmroleid' => 0, 'localsid' => 1], 'GMOnlineNum_Re', Daemon::GDELIVERYD);
 ```
 
+More in [`examples`](examples): roles, mail, ranking, punishments and a website using the HTTP API.
+
 `callMany` sends everything through one connection and returns the results in the same order. Each result keeps its own `retcode`, which the caller checks.
 
 **Edit a role only while it is offline.** The game server keeps online roles in memory and writes them over your change. `$api->gameMaster->gmQueryRoleInfo($roleid)` returns its status.

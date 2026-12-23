@@ -94,6 +94,11 @@ class RoleOperations extends Operations
         $this->call('ClearStorehousePasswd', ['roleid' => $roleid, 'rolename' => $rolename]);
     }
 
+    public function getRoleForbid(int $roleid): array
+    {
+        return $this->call('GetRoleForbid', ['key' => ['id' => $roleid]])['value'];
+    }
+
     public function getFriendList(int $roleid): array
     {
         return $this->call('GetFriendList', ['id' => $roleid]);

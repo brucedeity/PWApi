@@ -21,7 +21,15 @@ fwrite(STDOUT, stream_socket_get_name($server, false) . "\n");
 
 $frame = static fn(int $type, string $body): string => CompactUINT::encode($type) . CompactUINT::encode(strlen($body)) . $body;
 
-$answer = static function (int $type, string $body) use ($protocol, $marshaller, $getRoleBase, $getUserRoles, $frame): string
+$callNames = [];
+$forbids = [];
+
+foreach ($behaviour === 'server' ? $protocol->calls() : [] as $name)
+{
+    $callNames[$protocol->call($name)->type] = $name;
+}
+
+$answer = static function (int $type, string $body) use ($behaviour, $protocol, $marshaller, $getRoleBase, $getUserRoles, $frame, $callNames, &$forbids): string
 {
     if ($type === $getRoleBase)
     {
@@ -57,6 +65,61 @@ $answer = static function (int $type, string $body) use ($protocol, $marshaller,
         return $frame($protocol->message('GMListOnlineUser_Re')->type, $marshaller->marshal('GMListOnlineUser_Re', $reply));
     }
 
+    if ($behaviour === 'server' && $type === $protocol->message('GMOnlineNum')->type)
+    {
+        $query = $marshaller->unmarshal('GMOnlineNum', $body);
+
+        return $frame($protocol->message('GMOnlineNum_Re')->type, $marshaller->marshal('GMOnlineNum_Re', [...$query, 'total_num' => 4, 'local_num' => 0]));
+    }
+
+    if ($behaviour === 'server' && $type === $protocol->message('GMKickoutRole')->type)
+    {
+        $kick = $marshaller->unmarshal('GMKickoutRole', $body);
+        $forbids[$kick['kickroleid']][] = ['type' => 100, 'time' => $kick['forbid_time'], 'createtime' => 0, 'reason' => $kick['reason']];
+        $reply = ['retcode' => 0, 'gmroleid' => $kick['gmroleid'], 'localsid' => $kick['localsid'], 'kickroleid' => $kick['kickroleid']];
+
+        return $frame($protocol->message('GMKickoutRole_Re')->type, $marshaller->marshal('GMKickoutRole_Re', $reply));
+    }
+
+    if ($behaviour === 'server' && $type === $protocol->message('GMForbidRole')->type)
+    {
+        $forbid = $marshaller->unmarshal('GMForbidRole', $body);
+        $forbids[$forbid['dstroleid']][] = ['type' => $forbid['fbd_type'], 'time' => $forbid['forbid_time'], 'createtime' => 0, 'reason' => $forbid['reason']];
+
+        return '';
+    }
+
+    if (isset($callNames[$type]))
+    {
+        $call = $protocol->call($callNames[$type]);
+        $argument = $marshaller->unmarshal($call->argument, substr($body, 4));
+        $result = $marshaller->defaults($call->result);
+
+        if (isset($result['retcode']))
+        {
+            $result['retcode'] = 0;
+        }
+
+        if ($call->name === 'GetRoleData')
+        {
+            $result['value']['base'] = [...$result['value']['base'], 'id' => $argument['id'], 'name' => "Role{$argument['id']}"];
+            $result['value']['status']['level'] = $argument['id'] % 100;
+            $result['value']['pocket']['money'] = 500;
+        }
+
+        if ($call->name === 'PutRoleData' && $argument['value']['pocket']['money'] !== 5500)
+        {
+            $result['retcode'] = 1000;
+        }
+
+        if ($call->name === 'GetRoleForbid')
+        {
+            $result['value'] = $forbids[$argument['key']['id']] ?? [];
+        }
+
+        return $frame($type, pack('N', unpack('N', $body)[1] & 0x7fffffff) . $marshaller->marshal($call->result, $result));
+    }
+
     return '';
 };
 
@@ -88,6 +151,7 @@ while (($client = @stream_socket_accept($server, 30)) !== false)
 
             switch ($behaviour)
             {
+                case 'server':
                 case 'answer':
                 case 'greeting':
                     fwrite($client, UNSOLICITED . $reply);

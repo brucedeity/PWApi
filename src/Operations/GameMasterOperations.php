@@ -9,6 +9,8 @@ use PWApi\Protocol\Daemon;
 
 class GameMasterOperations extends Operations
 {
+    public const STATUS_OFFLINE = 0;
+    public const STATUS_ONGAME = 5;
     public const FBD_FORBID_LOGIN = 100;
     public const FBD_FORBID_TALK = 101;
     public const FBD_FORBID_TRADE = 102;
@@ -56,7 +58,7 @@ class GameMasterOperations extends Operations
 
     public function gmForbidRole(int $fbd_type, int $dstroleid, int $forbid_time, string $reason): void
     {
-        $this->request('GMForbidRole', ['fbd_type' => $fbd_type, 'dstroleid' => $dstroleid, 'forbid_time' => $forbid_time, 'reason' => $reason], Daemon::GDELIVERYD, ['fbd_type', 'dstroleid']);
+        $this->send('GMForbidRole', ['fbd_type' => $fbd_type, 'localsid' => self::localsid(), 'dstroleid' => $dstroleid, 'forbid_time' => $forbid_time, 'reason' => $reason], Daemon::GDELIVERYD);
     }
 
     public function gmGetGameAttri(int $attribute): string
