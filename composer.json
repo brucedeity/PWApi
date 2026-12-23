@@ -1,0 +1,40 @@
+{
+    "name": "brucedeity/pwapi",
+    "description": "Client for the Perfect World server daemons (gamedbd, gdeliveryd) speaking the GNET protocol up to elements.data v156",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "perfect-world",
+        "pwi",
+        "gnet",
+        "gamedbd",
+        "gdeliveryd",
+        "rpc"
+    ],
+    "require": {
+        "php-64bit": "^8.2",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PWApi\\": "src/",
+            "PWApi\\Extensions\\": "extensions/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PWApi\\Tests\\": "tests/",
+            "PWApi\\Tools\\": "tools/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "bin": [
+        "bin/pwapi"
+    ]
+}

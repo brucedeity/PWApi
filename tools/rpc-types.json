@@ -1,0 +1,1197 @@
+{
+    "AccountAddRole": {
+        "argument": "AccountAddRoleArg",
+        "result": "AccountAddRoleRes",
+        "daemon": "gauthd"
+    },
+    "AccountDelRole": {
+        "argument": "AccountDelRoleArg",
+        "result": "AccountDelRoleRes",
+        "daemon": "gauthd"
+    },
+    "ActivatePlayerData": {
+        "argument": "ActivatePlayerDataArg",
+        "result": "ActivatePlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "AddFaction": {
+        "argument": "AddFactionArg",
+        "result": "AddFactionRes",
+        "daemon": "gamedbd"
+    },
+    "AddFriendRqst": {
+        "argument": "AddFriendRqstArg",
+        "result": "AddFriendRqstRes",
+        "daemon": "glinkd"
+    },
+    "AddMember": {
+        "argument": "AddMemberArg",
+        "result": "AddMemberRes",
+        "daemon": "gamedbd"
+    },
+    "AnnounceFactionRoleDel": {
+        "argument": "AnnounceFactionRoleDelArg",
+        "result": "AnnounceFactionRoleDelRes",
+        "daemon": "gfaction"
+    },
+    "BattleEnd": {
+        "argument": "BattleEndArg",
+        "result": "BattleEndRes",
+        "daemon": "gdeliveryd"
+    },
+    "CanChangeRolename": {
+        "argument": "CanChangeRolenameArg",
+        "result": "CanChangeRolenameRes",
+        "daemon": "gamedbd"
+    },
+    "CashMoneyExchangeControl": {
+        "argument": "CashMoneyExchangeControlArg",
+        "result": "CashMoneyExchangeControlRes",
+        "daemon": "gdeliveryd"
+    },
+    "CashSerial": {
+        "argument": "CashSerialArg",
+        "result": "CashSerialRes",
+        "daemon": "gamedbd"
+    },
+    "ClearStorehousePasswd": {
+        "argument": "ClearStorehousePasswdArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "CouponExchange": {
+        "argument": "CouponExchangeArg",
+        "result": "CouponExchangeRes",
+        "daemon": "gauthd"
+    },
+    "DBAuctionBid": {
+        "argument": "DBAuctionBidArg",
+        "result": "DBAuctionBidRes",
+        "daemon": "gamedbd"
+    },
+    "DBAuctionClose": {
+        "argument": "DBAuctionCloseArg",
+        "result": "DBAuctionCloseRes",
+        "daemon": "gamedbd"
+    },
+    "DBAuctionGet": {
+        "argument": "DBAuctionGetArg",
+        "result": "DBAuctionGetRes",
+        "daemon": "gamedbd"
+    },
+    "DBAuctionList": {
+        "argument": "DBAuctionListArg",
+        "result": "DBAuctionListRes",
+        "daemon": "gamedbd"
+    },
+    "DBAuctionOpen": {
+        "argument": "DBAuctionOpenArg",
+        "result": "DBAuctionOpenRes",
+        "daemon": "gamedbd"
+    },
+    "DBAuctionTimeout": {
+        "argument": "AuctionId",
+        "result": "DBAuctionTimeoutRes",
+        "daemon": "gamedbd"
+    },
+    "DBAutolockGet": {
+        "argument": "DBAutolockGetArg",
+        "result": "DBAutolockGetRes",
+        "daemon": "gamedbd"
+    },
+    "DBAutolockSet": {
+        "argument": "DBAutolockSetArg",
+        "result": "Integer",
+        "daemon": "gamedbd"
+    },
+    "DBAutolockSetOffline": {
+        "argument": "DBAutolockSetOfflineArg",
+        "result": "DBAutolockSetOfflineRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleBonus": {
+        "argument": "DBBattleBonusArg",
+        "result": "DBBattleBonusRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleChallenge": {
+        "argument": "DBBattleChallengeArg",
+        "result": "DBBattleChallengeRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleEnd": {
+        "argument": "DBBattleEndArg",
+        "result": "DBBattleEndRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleLoad": {
+        "argument": "DBBattleLoadArg",
+        "result": "DBBattleLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleMail": {
+        "argument": "DBBattleMailArg",
+        "result": "DBBattleMailRes",
+        "daemon": "gamedbd"
+    },
+    "DBBattleSet": {
+        "argument": "DBBattleSetArg",
+        "result": "DBBattleSetRes",
+        "daemon": "gamedbd"
+    },
+    "DBBuyPoint": {
+        "argument": "DBBuyPointArg",
+        "result": "DBBuyPointRes",
+        "daemon": "gamedbd"
+    },
+    "DBClearConsumable": {
+        "argument": "DBClearConsumableArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBCopyRole": {
+        "argument": "DBCopyRoleArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBCountryBattleBonus": {
+        "argument": "DBCountryBattleBonusArg",
+        "result": "DBCountryBattleBonusRes",
+        "daemon": "gamedbd"
+    },
+    "DBCreateFactionFortress": {
+        "argument": "DBCreateFactionFortressArg",
+        "result": "DBCreateFactionFortressRes",
+        "daemon": "gamedbd"
+    },
+    "DBCreateRole": {
+        "argument": "DBCreateRoleArg",
+        "result": "DBCreateRoleRes",
+        "daemon": "gamedbd"
+    },
+    "DBDelFactionFortress": {
+        "argument": "DBDelFactionFortressArg",
+        "result": "DBDelFactionFortressRes",
+        "daemon": "gamedbd"
+    },
+    "DBDeleteMail": {
+        "argument": "DBDeleteMailArg",
+        "result": "GMailDefRes",
+        "daemon": "gamedbd"
+    },
+    "DBDeleteRole": {
+        "argument": "DBDeleteRoleArg",
+        "result": "DBDeleteRoleRes",
+        "daemon": "gamedbd"
+    },
+    "DBExchangeConsumePoints": {
+        "argument": "DBExchangeConsumePointsArg",
+        "result": "DBExchangeConsumePointsRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionAllianceApply": {
+        "argument": "DBFactionAllianceApplyArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionAllianceReply": {
+        "argument": "DBFactionAllianceReplyArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionFortressChallenge": {
+        "argument": "DBFactionFortressChallengeArg",
+        "result": "DBFactionFortressChallengeRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionFortressLoad": {
+        "argument": "DBFactionFortressLoadArg",
+        "result": "DBFactionFortressLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionHostileApply": {
+        "argument": "DBFactionHostileApplyArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionHostileReply": {
+        "argument": "DBFactionHostileReplyArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionPromote": {
+        "argument": "DBFactionPromoteArg",
+        "result": "DBFactionPromoteRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionRelationApplyTimeout": {
+        "argument": "DBFactionRelationApplyTimeoutArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionRelationTimeout": {
+        "argument": "DBFactionRelationTimeoutArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionRemoveRelationApply": {
+        "argument": "DBFactionRemoveRelationApplyArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionRemoveRelationReply": {
+        "argument": "DBFactionRemoveRelationReplyArg",
+        "result": "DBFactionRelationRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBFactionRename": {
+        "argument": "DBFactionRenameArg",
+        "result": "DBFactionRenameRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionResourceBattleBonus": {
+        "argument": "DBFactionResourceBattleBonusArg",
+        "result": "DBFactionResourceBattleBonusRes",
+        "daemon": "gamedbd"
+    },
+    "DBFactionUpgrade": {
+        "argument": "DBFactionUpgradeArg",
+        "result": "DBFactionUpgradeRes",
+        "daemon": "gamedbd"
+    },
+    "DBForbidUser": {
+        "argument": "ForbidUserArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBForceLoad": {
+        "argument": "DBForceLoadArg",
+        "result": "DBForceLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBGameTalkFactionInfo": {
+        "argument": "DBGameTalkFactionInfoArg",
+        "result": "DBGameTalkFactionInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBGameTalkRoleInfo": {
+        "argument": "DBGameTalkRoleInfoArg",
+        "result": "DBGameTalkRoleInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBGameTalkRoleList": {
+        "argument": "DBGameTalkRoleListArg",
+        "result": "DBGameTalkRoleListRes",
+        "daemon": "gamedbd"
+    },
+    "DBGameTalkRoleRelation": {
+        "argument": "DBGameTalkRoleRelationArg",
+        "result": "DBGameTalkRoleRelationRes",
+        "daemon": "gamedbd"
+    },
+    "DBGameTalkRoleStatus": {
+        "argument": "DBGameTalkRoleStatusArg",
+        "result": "DBGameTalkRoleStatusRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetConsumeInfos": {
+        "argument": "DBGetConsumeInfosArg",
+        "result": "DBGetConsumeInfosRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetMail": {
+        "argument": "GMailID",
+        "result": "DBGetMailRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetMailAttach": {
+        "argument": "DBGetMailAttachArg",
+        "result": "DBGetMailAttachRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetMailList": {
+        "argument": "RoleId",
+        "result": "DBGetMailListRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetPlayerProfileData": {
+        "argument": "DBGetPlayerProfileDataArg",
+        "result": "DBGetPlayerProfileDataRes",
+        "daemon": "gamedbd"
+    },
+    "DBGetReward": {
+        "argument": "DBGetRewardArg",
+        "result": "DBGetRewardRes",
+        "daemon": "gamedbd"
+    },
+    "DBKECandidateApply": {
+        "argument": "DBKECandidateApplyArg",
+        "result": "DBKECandidateApplyRes",
+        "daemon": "gamedbd"
+    },
+    "DBKECandidateConfirm": {
+        "argument": "DBKECandidateConfirmArg",
+        "result": "DBKECandidateConfirmRes",
+        "daemon": "gamedbd"
+    },
+    "DBKEDeleteCandidate": {
+        "argument": "DBKEDeleteCandidateArg",
+        "result": "DBKEDeleteCandidateRes",
+        "daemon": "gamedbd"
+    },
+    "DBKEDeleteKing": {
+        "argument": "DBKEDeleteKingArg",
+        "result": "DBKEDeleteKingRes",
+        "daemon": "gamedbd"
+    },
+    "DBKEKingConfirm": {
+        "argument": "DBKEKingConfirmArg",
+        "result": "DBKEKingConfirmRes",
+        "daemon": "gamedbd"
+    },
+    "DBKELoad": {
+        "argument": "DBKELoadArg",
+        "result": "DBKELoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBKEVoting": {
+        "argument": "DBKEVotingArg",
+        "result": "DBKEVotingRes",
+        "daemon": "gamedbd"
+    },
+    "DBLoadGlobalControl": {
+        "argument": "DBLoadGlobalControlArg",
+        "result": "DBLoadGlobalControlRes",
+        "daemon": "gamedbd"
+    },
+    "DBMapPasswordLoad": {
+        "argument": "DBMapPasswordLoadArg",
+        "result": "DBMapPasswordLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBMapPasswordSave": {
+        "argument": "DBMapPasswordSaveArg",
+        "result": "DBMapPasswordSaveRes",
+        "daemon": "gamedbd"
+    },
+    "DBModifyRoleData": {
+        "argument": "DBModifyRoleDataArg",
+        "result": "DBModifyRoleDataRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopActive": {
+        "argument": "DBPShopActiveArg",
+        "result": "DBPShopActiveRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopBuy": {
+        "argument": "DBPShopBuyArg",
+        "result": "DBPShopBuyRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopCancelGoods": {
+        "argument": "DBPShopCancelGoodsArg",
+        "result": "DBPShopCancelGoodsRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopClearGoods": {
+        "argument": "DBPShopClearGoodsArg",
+        "result": "DBPShopClearGoodsRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopCreate": {
+        "argument": "DBPShopCreateArg",
+        "result": "DBPShopCreateRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopDrawItem": {
+        "argument": "DBPShopDrawItemArg",
+        "result": "DBPShopDrawItemRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopGet": {
+        "argument": "DBPShopGetArg",
+        "result": "DBPShopGetRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopLoad": {
+        "argument": "DBPShopLoadArg",
+        "result": "DBPShopLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopManageFund": {
+        "argument": "DBPShopManageFundArg",
+        "result": "DBPShopManageFundRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopPlayerBuy": {
+        "argument": "DBPShopPlayerBuyArg",
+        "result": "DBPShopPlayerBuyRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopPlayerSell": {
+        "argument": "DBPShopPlayerSellArg",
+        "result": "DBPShopPlayerSellRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopSell": {
+        "argument": "DBPShopSellArg",
+        "result": "DBPShopSellRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopSetType": {
+        "argument": "DBPShopSetTypeArg",
+        "result": "DBPShopSetTypeRes",
+        "daemon": "gamedbd"
+    },
+    "DBPShopTimeout": {
+        "argument": "DBPShopTimeoutArg",
+        "result": "DBPShopTimeoutRes",
+        "daemon": "gamedbd"
+    },
+    "DBPlayerAskForPresent": {
+        "argument": "DBPlayerAskForPresentArg",
+        "result": "DBPlayerAskForPresentRes",
+        "daemon": "gamedbd"
+    },
+    "DBPlayerGivePresent": {
+        "argument": "DBPlayerGivePresentArg",
+        "result": "DBPlayerGivePresentRes",
+        "daemon": "gamedbd"
+    },
+    "DBPlayerPositionReset": {
+        "argument": "DBPlayerPositionResetArg",
+        "result": "DBPlayerPositionResetRes",
+        "daemon": "gamedbd"
+    },
+    "DBPlayerRename": {
+        "argument": "DBPlayerRenameArg",
+        "result": "DBPlayerRenameRes",
+        "daemon": "gamedbd"
+    },
+    "DBPutConsumePoints": {
+        "argument": "DBPutConsumePointsArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBPutFactionFortress": {
+        "argument": "DBPutFactionFortressArg",
+        "result": "DBPutFactionFortressRes",
+        "daemon": "gamedbd"
+    },
+    "DBPutForce": {
+        "argument": "DBPutForceArg",
+        "result": "DBPutForceRes",
+        "daemon": "gamedbd"
+    },
+    "DBPutGlobalControl": {
+        "argument": "DBPutGlobalControlArg",
+        "result": "DBPutGlobalControlRes",
+        "daemon": "gamedbd"
+    },
+    "DBPutPlayerProfileData": {
+        "argument": "DBPutPlayerProfileDataArg",
+        "result": "DBPutPlayerProfileDataRes",
+        "daemon": "gamedbd"
+    },
+    "DBPutRewardBonus": {
+        "argument": "DBPutRewardBonusArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBRawRead": {
+        "argument": "DBRawReadArg",
+        "result": "DBRawReadRes",
+        "daemon": "gamedbd"
+    },
+    "DBRefGetReferral": {
+        "argument": "Integer",
+        "result": "DBRefGetReferralRes",
+        "daemon": "gamedbd"
+    },
+    "DBRefGetReferrer": {
+        "argument": "Integer",
+        "result": "DBRefGetReferrerRes",
+        "daemon": "gamedbd"
+    },
+    "DBRefUpdateReferral": {
+        "argument": "DBRefUpdateReferralArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBRefUpdateReferrer": {
+        "argument": "DBRefUpdateReferrerArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBRefWithdrawTrans": {
+        "argument": "DBRefWithdrawTransArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DBRewardMature": {
+        "argument": "DBRewardMatureArg",
+        "result": "DBRewardMatureRes",
+        "daemon": "gamedbd"
+    },
+    "DBRoleNameList": {
+        "argument": "DBRoleNameListArg",
+        "result": "DBRoleNameListRes",
+        "daemon": "gamedbd"
+    },
+    "DBSellCancel": {
+        "argument": "SellID",
+        "result": "DBSyncSellInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBSellPoint": {
+        "argument": "SellPointArg",
+        "result": "SellPointRes",
+        "daemon": "gamedbd"
+    },
+    "DBSellTimeout": {
+        "argument": "SellID",
+        "result": "DBSyncSellInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBSendMail": {
+        "argument": "DBSendMailArg",
+        "result": "DBSendMailRes",
+        "daemon": "gamedbd"
+    },
+    "DBSendMassMail": {
+        "argument": "DBSendMassMailArg",
+        "result": "DBSendMassMailRes",
+        "daemon": "gamedbd"
+    },
+    "DBSetCashPassword": {
+        "argument": "DBSetCashPasswordArg",
+        "result": "DBSetCashPasswordRes",
+        "daemon": "gamedbd"
+    },
+    "DBSetMailAttr": {
+        "argument": "DBSetMailAttrArg",
+        "result": "DBSetMailAttrRes",
+        "daemon": "gamedbd"
+    },
+    "DBStockBalance": {
+        "argument": "DBStockBalanceArg",
+        "result": "DBStockBalanceRes",
+        "daemon": "gamedbd"
+    },
+    "DBStockCancel": {
+        "argument": "DBStockCancelArg",
+        "result": "DBStockCancelRes",
+        "daemon": "gamedbd"
+    },
+    "DBStockCommission": {
+        "argument": "DBStockCommissionArg",
+        "result": "DBStockCommissionRes",
+        "daemon": "gamedbd"
+    },
+    "DBStockLoad": {
+        "argument": "DBStockLoadArg",
+        "result": "DBStockLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBStockTransaction": {
+        "argument": "DBStockTransactionArg",
+        "result": "DBStockTransactionRes",
+        "daemon": "gamedbd"
+    },
+    "DBSyncSellInfo": {
+        "argument": "RoleId",
+        "result": "DBSyncSellInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBSysAuctionCashSpend": {
+        "argument": "DBSysAuctionCashSpendArg",
+        "result": "DBSysAuctionCashSpendRes",
+        "daemon": "gamedbd"
+    },
+    "DBSysAuctionCashTransfer": {
+        "argument": "DBSysAuctionCashTransferArg",
+        "result": "DBSysAuctionCashTransferRes",
+        "daemon": "gamedbd"
+    },
+    "DBSysMail3": {
+        "argument": "DBSysMail3Arg",
+        "result": "DBSysMail3Res",
+        "daemon": "gamedbd"
+    },
+    "DBTankBattleBonus": {
+        "argument": "DBTankBattleBonusArg",
+        "result": "DBTankBattleBonusRes",
+        "daemon": "gamedbd"
+    },
+    "DBTransPointDeal": {
+        "argument": "RoleId",
+        "result": "DBTransPointDealRes",
+        "daemon": "gamedbd"
+    },
+    "DBUndoDeleteRole": {
+        "argument": "DBUndoDeleteRoleArg",
+        "result": "DBUndoDeleteRoleRes",
+        "daemon": "gamedbd"
+    },
+    "DBUniqueDataLoad": {
+        "argument": "DBUniqueDataLoadArg",
+        "result": "DBUniqueDataLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBUniqueDataSave": {
+        "argument": "DBUniqueDataSaveArg",
+        "result": "DBUniqueDataSaveRes",
+        "daemon": "gamedbd"
+    },
+    "DBUpdatePlayerCrossInfo": {
+        "argument": "DBUpdatePlayerCrossInfoArg",
+        "result": "DBUpdatePlayerCrossInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBVerifyMaster": {
+        "argument": "DBVerifyMasterArg",
+        "result": "DefFactionRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeCancelPost": {
+        "argument": "DBWebTradeCancelPostArg",
+        "result": "DBWebTradeCancelPostRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeCancelShelf": {
+        "argument": "DBWebTradeCancelShelfArg",
+        "result": "DBWebTradeCancelShelfRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeGetRoleSimpleInfo": {
+        "argument": "DBWebTradeGetRoleSimpleInfoArg",
+        "result": "DBWebTradeGetRoleSimpleInfoRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeLoad": {
+        "argument": "DBWebTradeLoadArg",
+        "result": "DBWebTradeLoadRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeLoadSold": {
+        "argument": "DBWebTradeLoadSoldArg",
+        "result": "DBWebTradeLoadSoldRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradePost": {
+        "argument": "DBWebTradePostArg",
+        "result": "DBWebTradePostRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradePostExpire": {
+        "argument": "DBWebTradePostExpireArg",
+        "result": "DBWebTradePostExpireRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradePreCancelPost": {
+        "argument": "DBWebTradePreCancelPostArg",
+        "result": "DBWebTradePreCancelPostRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradePrePost": {
+        "argument": "DBWebTradePrePostArg",
+        "result": "DBWebTradePrePostRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeShelf": {
+        "argument": "DBWebTradeShelfArg",
+        "result": "DBWebTradeShelfRes",
+        "daemon": "gamedbd"
+    },
+    "DBWebTradeSold": {
+        "argument": "DBWebTradeSoldArg",
+        "result": "DBWebTradeSoldRes",
+        "daemon": "gamedbd"
+    },
+    "DelFaction": {
+        "argument": "FactionId",
+        "result": "DelFactionRes",
+        "daemon": "gamedbd"
+    },
+    "DelMember": {
+        "argument": "DelMemberArg",
+        "result": "DefFactionRes",
+        "daemon": "gamedbd"
+    },
+    "DelMemberSchedule": {
+        "argument": "DelMemberScheduleArg",
+        "result": "DefFactionRes",
+        "daemon": "gamedbd"
+    },
+    "DelPlayerData": {
+        "argument": "DelPlayerDataArg",
+        "result": "DelPlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "DelRole": {
+        "argument": "RoleId",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "DelUser": {
+        "argument": "UserID",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "FactionInviteJoin": {
+        "argument": "FactionInviteArg",
+        "result": "FactionInviteRes",
+        "daemon": "glinkd"
+    },
+    "FetchPlayerData": {
+        "argument": "FetchPlayerDataArg",
+        "result": "FetchPlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "ForbidUser": {
+        "argument": "ForbidUserArg",
+        "result": "ForbidUserRes",
+        "daemon": "gdeliveryd"
+    },
+    "FreezePlayerData": {
+        "argument": "FreezePlayerDataArg",
+        "result": "FreezePlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "GMGetGameAttri": {
+        "argument": "GMGetGameAttriArg",
+        "result": "GMGetGameAttriRes",
+        "daemon": "gdeliveryd"
+    },
+    "GMQueryRoleInfo": {
+        "argument": "RoleId",
+        "result": "GMQueryRoleInfoRes",
+        "daemon": "gdeliveryd"
+    },
+    "GMSetGameAttri": {
+        "argument": "GMSetGameAttriArg",
+        "result": "GMSetGameAttriRes",
+        "daemon": "gdeliveryd"
+    },
+    "GQueryPasswd": {
+        "argument": "GQueryPasswdArg",
+        "result": "GQueryPasswdRes",
+        "daemon": "gauthd"
+    },
+    "GetAddCashSN": {
+        "argument": "GetAddCashSNArg",
+        "result": "GetAddCashSNRes",
+        "daemon": "gamedbd"
+    },
+    "GetCashTotal": {
+        "argument": "GetCashTotalArg",
+        "result": "GetCashTotalRes",
+        "daemon": "gamedbd"
+    },
+    "GetFactionDetail": {
+        "argument": "FactionId",
+        "result": "FactionDetailRes",
+        "daemon": "gamedbd"
+    },
+    "GetFactionFortress": {
+        "argument": "GetFactionFortressArg",
+        "result": "GetFactionFortressRes",
+        "daemon": "gdeliveryd"
+    },
+    "GetFactionInfo": {
+        "argument": "FactionId",
+        "result": "FactionInfoRes",
+        "daemon": "gamedbd"
+    },
+    "GetFriendList": {
+        "argument": "RoleId",
+        "result": "FriendListRes",
+        "daemon": "gamedbd"
+    },
+    "GetMaxOnlineNum": {
+        "argument": "GetMaxOnlineNumArg",
+        "result": "GetMaxOnlineNumRes",
+        "daemon": "gdeliveryd"
+    },
+    "GetMessage": {
+        "argument": "RoleId",
+        "result": "GetMessageRes",
+        "daemon": "gamedbd"
+    },
+    "GetMoneyInventory": {
+        "argument": "GetMoneyInventoryArg",
+        "result": "GetMoneyInventoryRes",
+        "daemon": "gamedbd"
+    },
+    "GetRole": {
+        "argument": "RoleId",
+        "result": "RoleRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleBase": {
+        "argument": "RoleId",
+        "result": "RoleBaseRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleBaseStatus": {
+        "argument": "RoleId",
+        "result": "GetRoleBaseStatusRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleData": {
+        "argument": "RoleId",
+        "result": "RoleDataRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleEquipment": {
+        "argument": "RoleId",
+        "result": "RoleEquipmentRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleForbid": {
+        "argument": "GetRoleForbidArg",
+        "result": "GetRoleForbidRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleId": {
+        "argument": "GetRoleIdArg",
+        "result": "GetRoleIdRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleInfo": {
+        "argument": "RoleId",
+        "result": "RoleInfoRes",
+        "daemon": "gamedbd"
+    },
+    "GetRolePocket": {
+        "argument": "RoleId",
+        "result": "RolePocketRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleStatus": {
+        "argument": "RoleId",
+        "result": "RoleStatusRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleStorehouse": {
+        "argument": "RoleId",
+        "result": "RoleStorehouseRes",
+        "daemon": "gamedbd"
+    },
+    "GetRoleTask": {
+        "argument": "RoleId",
+        "result": "RoleTaskRes",
+        "daemon": "gamedbd"
+    },
+    "GetServerData": {
+        "argument": "GetServerDataArg",
+        "result": "GetServerDataRes",
+        "daemon": "gamedbd"
+    },
+    "GetTaskDataRpc": {
+        "argument": "GetTaskDataArg",
+        "result": "GetTaskDataRes",
+        "daemon": "gamedbd"
+    },
+    "GetUser": {
+        "argument": "UserArg",
+        "result": "UserRes",
+        "daemon": "gamedbd"
+    },
+    "GetUserCoupon": {
+        "argument": "GetUserCouponArg",
+        "result": "GetUserCouponRes",
+        "daemon": "gauthd"
+    },
+    "GetUserFaction": {
+        "argument": "UserFactionArg",
+        "result": "UserFactionRes",
+        "daemon": "gamedbd"
+    },
+    "GetUserRoles": {
+        "argument": "GetUserRolesArg",
+        "result": "GetUserRolesRes",
+        "daemon": "gamedbd"
+    },
+    "InstantAddCash": {
+        "argument": "InstantAddCashArg",
+        "result": "InstantAddCashRes",
+        "daemon": "gauthd"
+    },
+    "MatrixPasswd": {
+        "argument": "MatrixPasswdArg",
+        "result": "MatrixPasswdRes",
+        "daemon": "gauthd"
+    },
+    "MatrixPasswd2": {
+        "argument": "MatrixPasswdArg",
+        "result": "MatrixPasswd2Res",
+        "daemon": "gauthd"
+    },
+    "MatrixToken": {
+        "argument": "MatrixTokenArg",
+        "result": "MatrixTokenRes",
+        "daemon": "gauthd"
+    },
+    "MoveRoleCreate": {
+        "argument": "MoveRoleCreateArg",
+        "result": "MoveRoleCreateRes",
+        "daemon": "uniquenamed"
+    },
+    "PlayerIdentityMatch": {
+        "argument": "PlayerIdentityMatchArg",
+        "result": "PlayerIdentityMatchRes",
+        "daemon": "gdeliveryd"
+    },
+    "PlayerPositionResetRqst": {
+        "argument": "PlayerPositionResetRqstArg",
+        "result": "PlayerPositionResetRqstRes",
+        "daemon": "glinkd"
+    },
+    "PostCreateFaction": {
+        "argument": "PostCreateFactionArg",
+        "result": "PostCreateFactionRes",
+        "daemon": "uniquenamed"
+    },
+    "PostCreateFamily": {
+        "argument": "PostCreateFamilyArg",
+        "result": "PostCreateFamilyRes",
+        "daemon": "uniquenamed"
+    },
+    "PostCreateRole": {
+        "argument": "PostCreateRoleArg",
+        "result": "PostCreateRoleRes",
+        "daemon": "uniquenamed"
+    },
+    "PostDeleteFaction": {
+        "argument": "PostDeleteFactionArg",
+        "result": "PostDeleteFactionRes",
+        "daemon": "uniquenamed"
+    },
+    "PostDeleteFamily": {
+        "argument": "PostDeleteFamilyArg",
+        "result": "PostDeleteFamilyRes",
+        "daemon": "uniquenamed"
+    },
+    "PostDeleteRole": {
+        "argument": "PostDeleteRoleArg",
+        "result": "PostDeleteRoleRes",
+        "daemon": "uniquenamed"
+    },
+    "PreCreateFaction": {
+        "argument": "PreCreateFactionArg",
+        "result": "PreCreateFactionRes",
+        "daemon": "uniquenamed"
+    },
+    "PreCreateFamily": {
+        "argument": "PreCreateFamilyArg",
+        "result": "PreCreateFamilyRes",
+        "daemon": "uniquenamed"
+    },
+    "PreCreateRole": {
+        "argument": "PreCreateRoleArg",
+        "result": "PreCreateRoleRes",
+        "daemon": "uniquenamed"
+    },
+    "PreFactionRename": {
+        "argument": "PreFactionRenameArg",
+        "result": "PreFactionRenameRes",
+        "daemon": "uniquenamed"
+    },
+    "PrePlayerRename": {
+        "argument": "PrePlayerRenameArg",
+        "result": "PrePlayerRenameRes",
+        "daemon": "uniquenamed"
+    },
+    "PutFactionFortress": {
+        "argument": "PutFactionFortressArg",
+        "result": "PutFactionFortressRes",
+        "daemon": "gdeliveryd"
+    },
+    "PutFriendList": {
+        "argument": "FriendListPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutMessage": {
+        "argument": "Message",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutMoneyInventory": {
+        "argument": "PutMoneyInventoryArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRole": {
+        "argument": "RolePair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleBase": {
+        "argument": "RoleBasePair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleData": {
+        "argument": "RoleDataPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleEquipment": {
+        "argument": "RoleEquipmentPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleForbid": {
+        "argument": "RoleForbidPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRolePocket": {
+        "argument": "RolePocketPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleStatus": {
+        "argument": "RoleStatusPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleStorehouse": {
+        "argument": "RoleStorehousePair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutRoleTask": {
+        "argument": "RoleTaskPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutServerData": {
+        "argument": "PutServerDataArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutSpouse": {
+        "argument": "PutSpouseArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "PutTaskDataRpc": {
+        "argument": "PutTaskDataArg",
+        "result": "PutTaskDataRes",
+        "daemon": "gamedbd"
+    },
+    "PutUser": {
+        "argument": "UserPair",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "QueryUserid": {
+        "argument": "QueryUseridArg",
+        "result": "QueryUseridRes",
+        "daemon": "gamedbd"
+    },
+    "RenameRole": {
+        "argument": "RenameRoleArg",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "Roleid2Uid": {
+        "argument": "Roleid2UidArg",
+        "result": "Roleid2UidRes",
+        "daemon": "gamedbd"
+    },
+    "RolenameExists": {
+        "argument": "RolenameExistsArg",
+        "result": "RolenameExistsRes",
+        "daemon": "uniquenamed"
+    },
+    "SavePlayerData": {
+        "argument": "SavePlayerDataArg",
+        "result": "SavePlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "ServerForbidControl": {
+        "argument": "ServerForbidControlArg",
+        "result": "ServerForbidControlRes",
+        "daemon": "gdeliveryd"
+    },
+    "SysAuctionPrepareItem": {
+        "argument": "SysAuctionPrepareItemArg",
+        "result": "SysAuctionPrepareItemRes",
+        "daemon": "gamed"
+    },
+    "TouchPlayerData": {
+        "argument": "TouchPlayerDataArg",
+        "result": "TouchPlayerDataRes",
+        "daemon": "gamedbd"
+    },
+    "TradeInventory": {
+        "argument": "TradeInventoryArg",
+        "result": "TradeInventoryRes",
+        "daemon": "gamedbd"
+    },
+    "TradeSave": {
+        "argument": "TradeSaveArg",
+        "result": "TradeSaveRes",
+        "daemon": "gamedbd"
+    },
+    "TradeStartRqst": {
+        "argument": "TradeStartRqstArg",
+        "result": "TradeStartRqstRes",
+        "daemon": "glinkd"
+    },
+    "TransactionAbort": {
+        "argument": "TransactionId",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "TransactionAcquire": {
+        "argument": "TransactionTimeout",
+        "result": "TransactionId",
+        "daemon": "gamedbd"
+    },
+    "TransactionCommit": {
+        "argument": "TransactionId",
+        "result": "RpcRetcode",
+        "daemon": "gamedbd"
+    },
+    "Uid2Logicuid": {
+        "argument": "Uid2LogicuidArg",
+        "result": "Uid2LogicuidRes",
+        "daemon": "gamedbd"
+    },
+    "UpdateFaction": {
+        "argument": "UpdateFactionArg",
+        "result": "DefFactionRes",
+        "daemon": "gamedbd"
+    },
+    "UpdateUserFaction": {
+        "argument": "UpdateUserFactionArg",
+        "result": "UserFactionRes",
+        "daemon": "gamedbd"
+    },
+    "UserLogin": {
+        "argument": "UserLoginArg",
+        "result": "UserLoginRes",
+        "daemon": "gauthd"
+    },
+    "UserLogin2": {
+        "argument": "UserLogin2Arg",
+        "result": "UserLogin2Res",
+        "daemon": "gauthd"
+    },
+    "UserLogout": {
+        "argument": "UserLogoutArg",
+        "result": "UserLogoutRes",
+        "daemon": "gauthd"
+    },
+    "UserRoleCount": {
+        "argument": "UserRoleCountArg",
+        "result": "UserRoleCountRes",
+        "daemon": "uniquenamed"
+    }
+}
